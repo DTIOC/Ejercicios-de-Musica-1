@@ -1,0 +1,58 @@
+{
+  "title": "Figuras",
+  "author": "DTI Óscar Cárdenas (Creador / Administrador)",
+  "school": "IEMS, D.F.",
+  "date": "18/08/17",
+  "langCodes": [
+    "es"
+  ],
+  "languages": {
+    "es": "español"
+  },
+  "areas": {
+    "es": "Música"
+  },
+  "levels": {
+    "es": "Medio superior"
+  },
+  "description": {
+    "es": "El objetivo es reconocer los nombres de las figuras y silencios de la escritura musical."
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "figuras.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "files": [
+    "cuarto_o_negra_resized.jpg",
+    "cuarto_resized.jpg",
+    "cuatro_cuartos_resized.jpg",
+    "entero_o_redonda_resized.jpg",
+    "entero_resized.jpg",
+    "favicon.ico",
+    "figuras.jclic",
+    "figuras.jclic.js",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "medio_o_blanca_resized.jpg",
+    "medio_resized.jpg",
+    "octavo_o_corchea_resized.jpg",
+    "octavo_resized.jpg",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "seis_octavos_resized.jpg",
+    "silencio_de_cuarto_o_negra_resized.jpg",
+    "silencio_de_cuarto_resized.jpg",
+    "silencio_de_entero_o_redonda_resized.jpg",
+    "silencio_de_entero_resized.jpg",
+    "silencio_de_medio_o_blanca_resized.jpg",
+    "silencio_de_medio_resized.jpg",
+    "silencio_de_octavo_o_corchea_resized.jpg",
+    "silencio_de_octavo_resized.jpg",
+    "tres_medios_resized.jpg"
+  ]
+}
